@@ -1,11 +1,11 @@
-<div align="center">
+﻿<div align="center">
 
 <h1>Adefolalu Joseph</h1>
 <p><strong>CTO &bull; Full-Stack, AI &amp; Blockchain Engineer</strong></p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adefolalu--joseph-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adefolalu-joseph)
 [![Email](https://img.shields.io/badge/Email-oxdeve@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oxdeve@gmail.com)
-[![useMarket](https://img.shields.io/badge/useMarket-Live_App-0F4C35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://app.usemarket.store)
+[![useMarket](https://img.shields.io/badge/useMarket-Live_App-0F4C35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://usemarket.store)
 [![X](https://img.shields.io/badge/@oxdev.base.eth-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/oxdev.base.eth)
 
 </div>
@@ -18,7 +18,7 @@ Hands-on **CTO and Full-Stack AI Engineer** leading teams of **9–25** to ship 
 
 **Base Grant Recipient (2024)** · **6 Validated Smart-Contract Security Findings (3H / 1M / 2L)** · **Open-Source Contributor** (`DefiLlama`, `Chainlink`, `Electric Capital`, `Cyfrin`)
 
-> **Currently:** CTO & Lead Engineer at [**useMarket**](https://app.usemarket.store) — leading a **14-person team** serving **400+ vendors, 128 riders, and 1,000+ users** across web, mobile (Expo), and WhatsApp, powered by **Ayo** (stateful AI shopping & dispatch agent).
+> **Currently:** CTO & Lead Engineer at [**useMarket**](https://usemarket.store) — leading a **14-person team** serving **400+ vendors, 128 riders, and 1,000+ users** across web, mobile (Expo), and WhatsApp, powered by **Ayo** (stateful AI shopping & dispatch agent).
 
 ---
 
@@ -26,7 +26,7 @@ Hands-on **CTO and Full-Stack AI Engineer** leading teams of **9–25** to ship 
 
 | System | Scale & Impact | Architecture |
 |---|---|---|
-| [**useMarket**](https://app.usemarket.store) | **14 staff · 400+ vendors · 128 riders · 1,000+ users** — live multi-vendor commerce, logistics dispatch, RBAC/KYC, vendor payouts, and **Ayo** conversational AI agent | TypeScript, NestJS, PostgreSQL/PLpgSQL, Redis, React Native/Expo, WhatsApp Cloud API, Docker |
+| [**useMarket**](https://usemarket.store) | **14 staff · 400+ vendors · 128 riders · 1,000+ users** — live multi-vendor commerce, logistics dispatch, RBAC/KYC, vendor payouts, and **Ayo** conversational AI agent | TypeScript, NestJS, PostgreSQL/PLpgSQL, Redis, React Native/Expo, WhatsApp Cloud API, Docker |
 | **Clawdfather** | **~500 active users** — multi-tenant AI-agent hosting platform running managed **Hermes & OpenClaw** agents in isolated per-user Docker containers with automated secret rotation | TypeScript, Next.js, Prisma, Supabase, Docker, Turborepo |
 | **Investre** *(2024 Base Grant)* | **500+ daily agent interactions** — non-custodial multi-modal AI agent on Farcaster for on-chain analysis, grounded fact-checking, image editing, and wallet execution | TypeScript, LLM Tool-Calling, Grounded Search, Non-Custodial Wallets |
 | **Policast** | **9-person team · 13,000+ users** — decentralized LMSR prediction market and Farcaster mini-app with automated price discovery and early resolution | Solidity, Foundry, Next.js, TypeScript, viem/wagmi |
